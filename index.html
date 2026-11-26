@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>A surprise for Alee</title>
+
+  <!-- Typography & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,600&family=Kalam:wght@400;700&display=swap" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      background: #FBEFDD;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    #template-root {
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+      position: relative;
+    }
+    .tpl-loading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: #FBEFDD;
+      gap: 16px;
+    }
+    .tpl-spinner {
+      width: 32px;
+      height: 32px;
+      border: 3px solid rgba(163, 39, 43, 0.2);
+      border-top-color: #A3272B;
+      border-radius: 50%;
+      animation: tpl-spin 0.8s linear infinite;
+    }
+    .tpl-loading-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 18px;
+      color: #A3272B;
+      letter-spacing: 0.5px;
+    }
+    @keyframes tpl-spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script type="importmap">
+  {
+    "imports": {
+      "lucide-react": "https://esm.sh/lucide-react@0.469.0?external=react,react-dom",
+      "react": "https://esm.sh/react@19.0.0",
+      "react-dom": "https://esm.sh/react-dom@19.0.0?external=react",
+      "react-dom/client": "https://esm.sh/react-dom@19.0.0/client?external=react,react-dom",
+      "react/jsx-runtime": "https://esm.sh/react@19.0.0/jsx-runtime",
+      "react/jsx-dev-runtime": "https://esm.sh/react@19.0.0/jsx-dev-runtime",
+      "@alwaysyou/templates": "./alwaysyou-templates.js",
+      "framer-motion": "https://esm.sh/framer-motion@12.4.7?external=react,react-dom",
+      "motion": "https://esm.sh/motion@12.4.7?external=react,react-dom",
+      "motion/react": "https://esm.sh/motion@12.4.7/react?external=react,react-dom",
+      "react-pageflip": "https://esm.sh/react-pageflip@2.0.3?external=react,react-dom",
+      "canvas-confetti": "https://esm.sh/canvas-confetti@1.9.4",
+      "howler": "https://esm.sh/howler@2.2.4",
+      "three": "https://esm.sh/three@0.184.0",
+      "@react-three/fiber": "https://esm.sh/@react-three/fiber@9.0.0-rc.8?external=react,react-dom,three",
+      "@react-three/drei": "https://esm.sh/@react-three/drei@10.0.0-rc.2?external=react,react-dom,three,@react-three/fiber"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="template-root">
+    <div class="tpl-loading">
+      <div class="tpl-spinner"></div>
+      <div class="tpl-loading-text">Preparing a special surprise...</div>
+    </div>
+  </div>
+
+  <!-- Load Personalization Configuration -->
+  <script src="./config.js"></script>
+
+  <!-- Load Main Application Bundle -->
+  <script type="module" src="./bundle.local.js"></script>
+</body>
+</html>
